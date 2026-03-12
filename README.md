@@ -3,8 +3,8 @@
 This is a guide to setting up a hybrid memory configuration using the embeddings from cortecs. 
 To get more details/information on this memory system checkout https://clawdboss.ai/posts/give-your-clawdbot-permanent-memory.
 
-The installation process consists of four prompts. Before starting make sure that you copy the two files in this repo, config.ts and index.ts to your .openclaw/workspace folder. 
-Afterwards simply give your agent the four prompt one after another. Make sure to replace YOUR_CORTECS_API Keys in the prompts either by your actual API key or the recommended approach to be more secure, setup the cortecs API key environment variable by yourself.
+The installation process consists of four prompts. Before starting make sure that you copy the two files in this repo, **config.ts and index.ts** to your **.openclaw/workspace** folder. 
+Afterwards simply give your agent the four prompt one after another. **Make sure to replace YOUR_CORTECS_API Keys in the prompts either by your actual API key or the recommended approach to be more secure, setup the cortecs API key environment variable by yourself.**
 
 By default bge-multilingual-gemma2 is configured in the prompts to be the embedding model, if you want to change that, replace it in the prompt by your desired model. Note that you most likely also need to adjust the embedding.dimension paramaters if you change the model.
 
